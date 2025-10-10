@@ -12,15 +12,15 @@ try {
 } catch {}
 
 nav.innerHTML = `<div class="nav-left">
-        <img src="/Resources/logo.png" alt="Logo">
+      <a href="index.html"><img src="/Resources/logo.png" alt="Logo"></a>
     </div>
     <div class="nav-right">
         <ul class="nav-menu Underline-Effect">
           <li><a href="index.html">Home</a></li>
-            <li><a href="menu.html">Our Menu</a></li>
+            <li><a href="/Html files/menu.html">Our Menu</a></li>
             <li><a href="#">Know us More</a></li>
-            <li><a href="orders.html">Your Orders</a></li>
-            <li><a href="cart.html">Cart</a></li>
+            <li><a href="/Html files/orders.html">Your Orders</a></li>
+            <li><a href="/Html files/cart.html">Cart</a></li>
         </ul>
         ${
           isLogin
