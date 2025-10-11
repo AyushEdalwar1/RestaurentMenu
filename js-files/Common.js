@@ -12,20 +12,20 @@ try {
 } catch {}
 
 nav.innerHTML = `<div class="nav-left">
-      <a href="./index.html"><img src="/Resources/logo.png" alt="Logo"></a>
+      <a href="./index.html"><img src="../Resources/logo.png" alt="Logo"></a>
     </div>
     <div class="nav-right">
         <ul class="nav-menu Underline-Effect">
-          <li><a href="../index.html">Home</a></li>
-            <li><a href="../html-files/menu.html">Our Menu</a></li>
+          <li><a href="./index.html">Home</a></li>
+            <li><a href="./menu.html">Our Menu</a></li>
             <li><a href="#">Know us More</a></li>
-            <li><a href="../html-files/orders.html">Your Orders</a></li>
-            <li><a href="../html-files/cart.html">Cart</a></li>
+            <li><a href="./orders.html">Your Orders</a></li>
+            <li><a href="./cart.html">Cart</a></li>
         </ul>
         ${
           isLogin
             ? `<p> ${loginDetails.name}</p>`
-            : '<a href="../html-files/signup.html"><button id="login-button">Login/SignUp</button></a>'
+            : '<a href="./signup.html"><button id="login-button">Login/SignUp</button></a>'
         }
 
     </div>`;
