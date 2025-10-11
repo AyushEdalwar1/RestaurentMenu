@@ -12,7 +12,7 @@ try {
 } catch {}
 
 nav.innerHTML = `<div class="nav-left">
-      <a href="./index.html"><img src="../Resources/logo.png" alt="Logo"></a>
+      <a href="./index.html"><img src="./Resources/logo.png" alt="Logo"></a>
     </div>
     <div class="nav-right">
         <ul class="nav-menu Underline-Effect">
@@ -33,7 +33,7 @@ nav.innerHTML = `<div class="nav-left">
 const footer = document.createElement("footer");
 footer.innerHTML = `<div class="footer-main">
             <div class="footer-logo">
-                <img src="/Resources/logo.png" alt="Logo">
+                <img src="./Resources/logo.png" alt="Logo">
             </div>
             <div class="links">
                 <p class="footer-heading">Quick links</p>
