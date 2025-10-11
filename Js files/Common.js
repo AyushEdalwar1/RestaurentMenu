@@ -16,7 +16,7 @@ nav.innerHTML = `<div class="nav-left">
     </div>
     <div class="nav-right">
         <ul class="nav-menu Underline-Effect">
-          <li><a href="index.html">Home</a></li>
+          <li><a href="../index.html">Home</a></li>
             <li><a href="../Html files/menu.html">Our Menu</a></li>
             <li><a href="#">Know us More</a></li>
             <li><a href="../Html files/orders.html">Your Orders</a></li>
